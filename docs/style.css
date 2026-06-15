@@ -1,0 +1,29 @@
+html,body{
+  margin: 0;
+  height: 100%;
+}
+body{
+  height: 100%;
+  width: 100%;
+}
+main{
+  margin: 0;
+  height: 100%;
+  width: 100%;
+  background: red;
+}
+.container{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 5px 10px;
+}
+button{
+  background: rgba(0, 0, 0, 0.3);
+}
+.le{
+  grid-column: 1/4;
+}
+main{
+  display:flex;
+  flex-direction: row;
+}
